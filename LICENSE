@@ -1,6 +1,6 @@
 SPDX-License-Identifier: MIT
 
-MIT License
+MIT License — entry "Turn Down the Bed" (thankful-b32-turn-down-bed)
 
 Copyright (c) 2026 5T9HW9rv78qRFEySiNNx3W3UXDjyFnaubip3LUoGuwwm
 
@@ -12,7 +12,8 @@ copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+copies or substantial portions of the Software, including the entry text
+produced by main.py.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
